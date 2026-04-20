@@ -1,0 +1,44 @@
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    margin: 40px;
+    color: #e2e8f0;
+}
+
+h1 {
+    font-weight: 800;
+    color: #38bdf8;
+    text-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
+}
+
+h2 {
+    font-weight: 600;
+    color: #f8fafc;
+    margin-top: 20px;
+}
+
+p {
+    font-weight: 400;
+    color: #cbd5e1;
+}
+
+a {
+    color: #22d3ee;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #67e8f9;
+    text-decoration: underline;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+img {
+    margin-top: 20px;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arwa's Server :)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Welcome to my server!</h1>
+
+    <p>
+        This is my custom HTTP server built in Python for CPAN226.
+        I made it from scratch using sockets (no frameworks).
+    </p>
+
+    <h2>What this server can do:</h2>
+    <ul>
+        <li>Handle browser requests</li>
+        <li> Serve HTML pages</li>
+        <li> Load images and files</li>
+        <li> Show 404 errors if something doesn't exist</li>
+        <li> Handle multiple users at the same time (multithreading)</li>
+    </ul>
+
+    <h2>Try clicking these:</h2>
+    <ul>
+        <li><a href="/about.html">About page</a></li>
+        <li><a href="/sample.txt">Text file</a></li>
+        <li><a href="/image.jpg">Image</a></li>
+        <li><a href="/doesnotexist.html">Broken link (404 test)</a></li>
+    </ul>
+
+    <h2>Random test image:</h2>
+    <img src="/image.jpg" alt="Test image" width="300">
+
+    <p style="margin-top: 30px;">
+        Built by Arwa Abdirahman
+    </p>
+
+</body>
+</html>
