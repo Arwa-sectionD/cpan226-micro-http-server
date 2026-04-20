@@ -40,8 +40,8 @@ The objective of this project was to build a custom “Micro” HTTP/1.1 server 
 
 ## How to Run
 
-1. Open the project folder in VS Code
-2. Open a terminal
+1. Open the project folder in VS Code  
+2. Open a terminal  
 3. Run:
 
 ```bash
